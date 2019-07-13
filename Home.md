@@ -36,12 +36,12 @@ Build backend RESTful API for network reporting and fetching.
 			"auth" : "wpa"
 		}
 
-		iii. report network throughput
+		iii. report network throughput (if no such network exists, create new one)
 		Request: 
 		POST http://my-service/api/network/report
 		{
 			"device_id": "a1b2",
-			"network_id": "123456",
+			"network_id": "6",
 			"throughput" : 500
 		}
 		Response: 
